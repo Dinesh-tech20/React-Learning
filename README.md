@@ -1,2 +1,6 @@
-# React-Learning
-⚛️ My React.js learning journey 🚀 | Exploring Components, Props, Hooks, API Integration, Tailwind CSS &amp; Real-World Projects. 💻
+⚛️ React.js Learning Journey 🚀
+
+A collection of my React.js practice, concepts, hands-on experiments, UI projects, state management, API integration, and mini projects.
+
+💻 Learning | Building | Improving
+🎯 Goal: Becoming a Skilled Full Stack Developer.
